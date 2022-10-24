@@ -6,7 +6,7 @@
 
 * [Italics and Bold](https://github.com/Patrick-M-C/Studieteknik/wiki/Italics-and-Bold)
 
-* Headers
+* [Header](https://github.com/Patrick-M-C/Studieteknik/wiki/Header)
 
 * Links
 

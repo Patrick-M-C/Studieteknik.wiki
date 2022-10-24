@@ -1,1 +1,6 @@
-Welcome to the Studieteknik wiki!
+# Studieteknik
+
+### [Målpinde](https://github.com/Patrick-M-C/Studieteknik/wiki/M%C3%A5lpind)
+
+### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
+

@@ -1,0 +1,5 @@
+![Studieteknik 14](https://user-images.githubusercontent.com/84278175/197472387-af41aba9-0a23-4b23-9e9b-ba2319bc214c.png)
+![Studieteknik 15](https://user-images.githubusercontent.com/84278175/197472393-156b3507-62e3-4495-8c41-01ef78c499ec.png)
+![Studieteknik 16](https://user-images.githubusercontent.com/84278175/197472403-95135ee2-306d-4c0c-8ac0-1d19fc748e5d.png)
+![Studieteknik 17](https://user-images.githubusercontent.com/84278175/197472417-f67f5216-8bf2-47e8-8ea1-7f56e4a353ff.png)
+![Studieteknik 18](https://user-images.githubusercontent.com/84278175/197472442-9726bd3e-c9b3-43ad-b08e-64c721319b38.png)

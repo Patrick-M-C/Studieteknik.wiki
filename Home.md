@@ -16,7 +16,7 @@
 
 * [Lists](https://github.com/Patrick-M-C/Studieteknik/wiki/Lists)
 
-* Paragraphs
+* [Paragraphs](https://github.com/Patrick-M-C/Studieteknik/wiki/Paragraph)
 
-### My Board
+### [My Board](https://www.markdowntutorial.com/conclusion/)
 

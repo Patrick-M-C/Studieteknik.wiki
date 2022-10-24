@@ -12,7 +12,7 @@
 
 * [Images](https://github.com/Patrick-M-C/Studieteknik/wiki/Images)
 
-* Blockquotes
+* [Blockquotes](https://github.com/Patrick-M-C/Studieteknik/wiki/Blockquotes)
 
 * Lists
 

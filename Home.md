@@ -18,5 +18,5 @@
 
 * [Paragraphs](https://github.com/Patrick-M-C/Studieteknik/wiki/Paragraph)
 
-### [My Board](https://www.markdowntutorial.com/conclusion/)
+### [My Board](https://github.com/users/Patrick-M-C/projects/1/views/1)
 

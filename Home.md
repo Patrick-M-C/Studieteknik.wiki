@@ -14,7 +14,7 @@
 
 * [Blockquotes](https://github.com/Patrick-M-C/Studieteknik/wiki/Blockquotes)
 
-* Lists
+* [Lists](https://github.com/Patrick-M-C/Studieteknik/wiki/Lists)
 
 * Paragraphs
 

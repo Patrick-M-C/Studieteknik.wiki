@@ -8,7 +8,7 @@
 
 * [Header](https://github.com/Patrick-M-C/Studieteknik/wiki/Header)
 
-* Links
+* [Links](https://github.com/Patrick-M-C/Studieteknik/wiki/Links)
 
 * Images
 

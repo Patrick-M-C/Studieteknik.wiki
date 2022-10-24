@@ -4,3 +4,19 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
+* Italics and bold
+
+* Headers
+
+* Links
+
+* Images
+
+* Blockquotes
+
+* Lists
+
+* Paragraphs
+
+### My Board
+

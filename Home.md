@@ -22,4 +22,4 @@
 
 ### Softwareudviklingsmodeller
 
-* Besvar her
+* [Besvar her](https://github.com/Patrick-M-C/Studieteknik/wiki/%C3%98velse-1:-Scenario)

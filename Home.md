@@ -26,4 +26,4 @@
 
 ### User story for søgemaskinen for H3 forløb
 
-* Besvar her
+* [Besvar her](https://github.com/Patrick-M-C/Studieteknik/wiki/%C3%98velse-2:-User-story)

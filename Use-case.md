@@ -12,4 +12,6 @@ Tryk 3 for at displaye elever og returner elever
 
 Når indputtet er indtastet så displayer den en lille liste over givende inquery
 
+Søgemaskinen kan også melde fejl ved enten input som ikke stemmer overens med dens søgekritirie og vil derefter give en fejl besked
+
 ![Use case](https://user-images.githubusercontent.com/84278175/198211175-9bbc03fc-8218-45a6-a3a9-a6392786343b.png)

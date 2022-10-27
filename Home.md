@@ -32,4 +32,4 @@
 
 * [Use case](https://github.com/Patrick-M-C/Studieteknik/wiki/Use-case)
 
-* Mockup
+* [Mockup](https://github.com/Patrick-M-C/Studieteknik/wiki/Mockup)

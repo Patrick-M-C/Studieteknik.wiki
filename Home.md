@@ -28,9 +28,11 @@
 
 * [Besvar her](https://github.com/Patrick-M-C/Studieteknik/wiki/%C3%98velse-2:-User-story)
 
-### Use case, Wireframe, Mockup etc.
+### Use case
 
 * [Use case](https://github.com/Patrick-M-C/Studieteknik/wiki/Use-case)
+
+### Design
 
 * [Mockup](https://github.com/Patrick-M-C/Studieteknik/wiki/Mockup)
 

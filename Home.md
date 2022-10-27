@@ -31,3 +31,5 @@
 ### Use case, Wireframe, Mockup etc.
 
 * [Use case](https://github.com/Patrick-M-C/Studieteknik/wiki/Use-case)
+
+* Mockup

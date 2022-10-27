@@ -3,7 +3,8 @@ Vores søgeprogram gør det muligt at kunne søge efter specifikt i vores system
 
 Ved at trykke 1 i systemet ryger du 1 niveau længere ind hvor du derefter skal skrive hvilket fag som du leder efter, i dette tilfælde skriver Studieteknik og derefter vil en liste blive displayed hvor lærens navn bliver vist, men også de elever som er i klassen.
 
-Brug af søgemaskine
+## _Brug af søgemaskine_
+
 Tryk på 1 for at displaye og retunere fag 
 
 Tryk 2 for at displaye og returner lærer
